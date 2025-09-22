@@ -1,6 +1,13 @@
-## Hi there 👋
+## lighting artist & TA in VFX👋
 
-Works lighting artist & TA in VFX
+### Who Am I
+-
+-
+-
+
+### Experience
+
+### 
 
 <!--
 **to4leaf/to4leaf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
